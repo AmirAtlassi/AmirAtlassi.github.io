@@ -40,8 +40,18 @@
  <div class="world-console"><div><span class="world-indicator"></span><span>THE WORLDS I BUILD</span></div><div class="world-switch" role="group" aria-label="Explore my three worlds"><button type="button" data-world-choice="industry" aria-pressed="true">01 <b>INDUSTRY</b></button><button type="button" data-world-choice="code" aria-pressed="false">02 <b>CODE</b></button><button type="button" data-world-choice="play" aria-pressed="false">03 <b>PLAY</b></button></div></div>
  <div class="world-viewport">
   <div class="world-stars" aria-hidden="true"></div><div class="world-orbit" aria-hidden="true"></div>
-  <div class="world-panel world-industry" data-world-panel="industry" aria-hidden="false"><div class="refinery-layer"><img class="world-art" src="assets/art/industry.webp" srcset="assets/art/industry-small.webp 900w, assets/art/industry.webp 1920w" sizes="(max-width:760px) 100vw, 1080px" width="1920" height="640" alt="" fetchpriority="high" decoding="async"></div><div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div><div class="industry-label world-object-label">EPC / PETROCHEMICAL <span>Engineering at real-world scale.</span></div></div>
-  <div class="world-panel world-code" data-world-panel="code" aria-hidden="true" inert><img class="world-art code-scene-art" src="assets/art/automation.webp" srcset="assets/art/automation-small.webp 900w, assets/art/automation.webp 1920w" sizes="(max-width:760px) 100vw, 1080px" width="1920" height="640" alt="" loading="lazy" decoding="async">
+  <div class="world-panel world-industry" data-world-panel="industry" aria-hidden="false">
+   <div class="refinery-layer">
+    <video class="world-art" autoplay loop muted playsinline poster="assets/art/industry.webp" onended="this.currentTime=0; this.play();" style="width:100%;height:100%;object-fit:cover;display:block;">
+     <source src="assets/art/industry.mp4" type="video/mp4">
+    </video>
+   </div>
+   <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div><div class="industry-label world-object-label">EPC / PETROCHEMICAL <span>Engineering at real-world scale.</span></div>
+  </div>
+  <div class="world-panel world-code" data-world-panel="code" aria-hidden="true" inert>
+   <video class="world-art code-scene-art" autoplay loop muted playsinline poster="assets/art/automation.webp" onended="this.currentTime=0; this.play();" style="width:100%;height:100%;object-fit:cover;display:block;">
+    <source src="assets/art/automation.mp4" type="video/mp4">
+   </video>
    <div class="code-terminal"><div class="terminal-top"><i></i><i></i><i></i><span>automation.py</span></div><div class="terminal-code"><span class="code-comment"># Make the repetitive disappear.</span><br><span class="code-purple">for</span> document <span class="code-purple">in</span> vendor_package:<br>&nbsp;&nbsp;status = <span class="code-gold">check_progress</span>(document)<br>&nbsp;&nbsp;report.<span class="code-gold">add</span>(status)<br><br><span class="code-gold">export_report</span>(<span class="code-green">"ready_to_share.pdf"</span>)<span class="code-cursor">▌</span></div></div>
    <div class="data-transfer" aria-hidden="true"><span></span><span></span><span></span><b>→</b></div>
    <div class="report-preview"><div class="report-top"><span>VENDOR STATUS</span><b>✓</b></div><h3>Clarity. In seconds.</h3><div class="report-row"><span>Document register</span><b>CHECKED</b></div><div class="report-row"><span>Approval status</span><b>CHECKED</b></div><div class="report-row"><span>Missing documents</span><b>IDENTIFIED</b></div><div class="report-ready">✓ &nbsp; Report ready to share</div></div>
