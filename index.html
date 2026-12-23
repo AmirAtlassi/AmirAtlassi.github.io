@@ -15,6 +15,69 @@
 <meta property="og:image" content="https://amiratlassi.github.io/assets/doc-status-poster.jpg">
 <meta name="description" content="Project coordinator and expeditor with 20 years in construction and petrochemical EPC. Builds Excel VBA and Python automation for document control and procurement, plus games and engineering tools.">
 <link rel="stylesheet" href="assets/css/site.css?v=bespoke-games-2">
+<style>
+.atlas-video-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.atlas-vertical-video {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 9 / 16 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.atlas-vertical-video video {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+.wonderlume-video-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.wonderlume-horizontal-video {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.wonderlume-horizontal-video video {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+</style>
 </head>
 <body id="top">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -124,8 +187,16 @@
 
 <div class="grid">
 <div class="card c-purple wide atlas-showcase" id="atlas-bird">
-<div class="pic">
-<img src="assets/atlas-bird.webp" alt="Atlas Bird featured artwork" data-zoom width="1024" height="500" loading="lazy" decoding="async">
+<div class="pic atlas-video-wrap">
+  <div class="demo-media atlas-vertical-video">
+    <video controls playsinline preload="none" poster="assets/atlas-bird-poster.jpg" aria-label="Atlas Bird gameplay trailer">
+      <source src="assets/atlas-bird-trailer.mp4" type="video/mp4">
+    </video>
+    <button class="demo-play" type="button" aria-label="Play Atlas Bird trailer">
+      <span class="demo-play-icon" aria-hidden="true">▶</span>
+      <span>Watch trailer</span>
+    </button>
+  </div>
 </div>
 <div class="t">
 <span class="atlas-eyebrow">An independent game by Amir Atlassi</span>
@@ -152,6 +223,35 @@
 <img src="assets/godot-sauna.webp" alt="Atlas Bird: sauna scene" data-zoom width="560" height="1400" loading="lazy" decoding="async">
 <img src="assets/godot-arctic.webp" alt="Atlas Bird: Arctic sunset" data-zoom width="560" height="1400" loading="lazy" decoding="async">
 <img src="assets/greenland.webp" alt="Atlas Bird: Greenland stage 7 artwork" data-zoom width="480" height="1200" loading="lazy" decoding="async">
+</div>
+
+<div class="grid" style="margin-top:32px">
+<div class="card c-purple wide atlas-showcase" id="wonderlume">
+<div class="pic wonderlume-video-wrap">
+  <div class="demo-media wonderlume-horizontal-video">
+    <video controls playsinline preload="none" poster="assets/wonderlume-poster.jpg" aria-label="Wonderlume teaser trailer">
+      <source src="assets/wonderlume-trailer.mp4" type="video/mp4">
+    </video>
+    <button class="demo-play" type="button" aria-label="Play Wonderlume trailer">
+      <span class="demo-play-icon" aria-hidden="true">▶</span>
+      <span>Watch trailer</span>
+    </button>
+  </div>
+</div>
+<div class="t">
+<span class="atlas-eyebrow">An independent game in development</span>
+<h3>Wonderlume</h3>
+<p class="atlas-hook">Strange events in Bellora.<br>A musical mystery awaits.</p>
+<p>Follow Pani, Dayi and Pinky as they uncover strange events across the whimsical world of Bellora. Solve bite-sized mini-games that visibly awaken every scene—bringing hidden doors, bridges, melodies and new discoveries to life.</p>
+<div class="tags">
+<i>Adventure</i><i>Mini-games</i><i>In development</i><i>Built with Godot</i>
+</div>
+<p style="margin-top:16px">
+<a class="btn p"
+   href="mailto:AmirAtlassi81@gmail.com?subject=Wonderlume%20Early%20Tester">Join as an early tester ↗</a>
+</p>
+</div>
+</div>
 </div>
 
 <h3 class="sub">Brick-Out · playable right here</h3>
